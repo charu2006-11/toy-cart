@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <!-- jungle green background -->
+  <rect width="300" height="300" fill="#E8F5E9" rx="20"/>
+  <!-- ground -->
+  <rect x="0" y="252" width="300" height="48" fill="#C8E6C9" rx="0"/>
+  <!-- ferns background -->
+  <path d="M0 252 Q30 210 20 180 Q40 200 30 230" fill="#81C784" opacity="0.5"/>
+  <path d="M270 252 Q280 200 260 170 Q290 195 285 235" fill="#81C784" opacity="0.5"/>
+  <!-- body -->
+  <ellipse cx="162" cy="190" rx="88" ry="66" fill="#558B2F"/>
+  <!-- neck -->
+  <path d="M118 148 Q105 96 122 62 Q132 44 150 48 Q168 52 164 82 L162 148 Z" fill="#558B2F"/>
+  <!-- head -->
+  <ellipse cx="138" cy="48" rx="38" ry="28" fill="#558B2F"/>
+  <!-- snout -->
+  <ellipse cx="166" cy="56" rx="22" ry="14" fill="#33691E"/>
+  <!-- nostrils -->
+  <circle cx="172" cy="50" r="4" fill="#1B5E20"/>
+  <circle cx="182" cy="52" r="4" fill="#1B5E20"/>
+  <!-- eye -->
+  <circle cx="124" cy="38" r="12" fill="#fff"/>
+  <circle cx="126" cy="38" r="7"  fill="#1B5E20"/>
+  <circle cx="128" cy="36" r="2.5" fill="#fff"/>
+  <!-- teeth -->
+  <rect x="158" y="62" width="8"  height="12" rx="2" fill="#fff"/>
+  <rect x="170" y="62" width="8"  height="12" rx="2" fill="#fff"/>
+  <rect x="182" y="62" width="6"  height="10" rx="2" fill="#fff"/>
+  <!-- spines on back -->
+  <polygon points="130,142 122,100 140,142" fill="#33691E"/>
+  <polygon points="150,138 144,95  162,138" fill="#33691E"/>
+  <polygon points="170,142 166,100 182,142" fill="#33691E"/>
+  <polygon points="188,148 186,110 200,148" fill="#33691E"/>
+  <!-- tail -->
+  <path d="M248 200 Q292 188 288 218 Q278 242 248 230" fill="#558B2F"/>
+  <!-- front legs -->
+  <rect x="102" y="238" width="32" height="46" rx="14" fill="#33691E"/>
+  <rect x="144" y="242" width="32" height="42" rx="14" fill="#33691E"/>
+  <!-- back legs -->
+  <rect x="190" y="238" width="36" height="48" rx="14" fill="#33691E"/>
+  <!-- belly -->
+  <ellipse cx="162" cy="198" rx="52" ry="38" fill="#8BC34A" opacity="0.7"/>
+  <!-- spots -->
+  <circle cx="180" cy="175" r="10" fill="#33691E" opacity="0.4"/>
+  <circle cx="152" cy="190" r="8"  fill="#33691E" opacity="0.3"/>
+  <circle cx="196" cy="198" r="7"  fill="#33691E" opacity="0.35"/>
+</svg>

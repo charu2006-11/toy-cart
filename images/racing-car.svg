@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <!-- track/asphalt background -->
+  <rect width="300" height="300" fill="#263238" rx="20"/>
+  <!-- road markings -->
+  <rect x="0"   y="235" width="300" height="8" fill="#FFD600" opacity="0.4"/>
+  <rect x="20"  y="247" width="50"  height="6" fill="#fff" opacity="0.3" rx="3"/>
+  <rect x="90"  y="247" width="50"  height="6" fill="#fff" opacity="0.3" rx="3"/>
+  <rect x="160" y="247" width="50"  height="6" fill="#fff" opacity="0.3" rx="3"/>
+  <rect x="230" y="247" width="50"  height="6" fill="#fff" opacity="0.3" rx="3"/>
+  <!-- car shadow -->
+  <ellipse cx="150" cy="232" rx="100" ry="12" fill="rgba(0,0,0,0.4)"/>
+  <!-- car body -->
+  <rect x="30" y="165" width="240" height="58" rx="14" fill="#E53935"/>
+  <!-- cockpit / cabin -->
+  <path d="M85 165 Q100 110 135 105 L185 105 Q220 110 225 165 Z" fill="#C62828"/>
+  <!-- windscreen -->
+  <path d="M108 163 Q118 122 148 117 L172 117 Q200 124 202 163 Z" fill="#81D4FA" opacity="0.9"/>
+  <!-- front splitter -->
+  <rect x="230" y="185" width="48" height="12" rx="4" fill="#B71C1C"/>
+  <!-- rear wing -->
+  <rect x="18"  y="160" width="55" height="8"  rx="4" fill="#B71C1C"/>
+  <rect x="18"  y="155" width="8"  height="18" rx="3" fill="#B71C1C"/>
+  <rect x="57"  y="155" width="8"  height="18" rx="3" fill="#B71C1C"/>
+  <!-- wheels -->
+  <circle cx="82"  cy="224" r="36" fill="#1A1A1A"/>
+  <circle cx="82"  cy="224" r="24" fill="#37474F"/>
+  <circle cx="82"  cy="224" r="10" fill="#CFD8DC"/>
+  <circle cx="220" cy="224" r="36" fill="#1A1A1A"/>
+  <circle cx="220" cy="224" r="24" fill="#37474F"/>
+  <circle cx="220" cy="224" r="10" fill="#CFD8DC"/>
+  <!-- yellow stripe -->
+  <rect x="30" y="180" width="240" height="10" rx="4" fill="#FFD600" opacity="0.85"/>
+  <!-- race number -->
+  <rect x="120" y="132" width="60" height="36" rx="6" fill="#fff" opacity="0.9"/>
+  <text x="150" y="158" text-anchor="middle" font-size="26" font-weight="900" font-family="Arial" fill="#E53935">7</text>
+  <!-- headlights glow -->
+  <circle cx="268" cy="188" r="12" fill="#FFD600" opacity="0.9"/>
+  <circle cx="268" cy="188" r="20" fill="#FFD600" opacity="0.2"/>
+  <!-- speed lines -->
+  <line x1="8" y1="170" x2="30" y2="170" stroke="#FFD600" stroke-width="3" opacity="0.7"/>
+  <line x1="4" y1="183" x2="30" y2="183" stroke="#FFD600" stroke-width="2" opacity="0.5"/>
+  <line x1="8" y1="196" x2="30" y2="196" stroke="#FFD600" stroke-width="3" opacity="0.7"/>
+</svg>
