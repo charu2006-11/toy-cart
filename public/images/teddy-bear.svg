@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <!-- warm cream background -->
+  <rect width="300" height="300" fill="#FFF3E0" rx="20"/>
+  <!-- body -->
+  <ellipse cx="150" cy="200" rx="72" ry="78" fill="#D4873E"/>
+  <!-- left ear -->
+  <circle cx="88" cy="88" r="28" fill="#D4873E"/>
+  <circle cx="88" cy="88" r="16" fill="#E8A85A"/>
+  <!-- right ear -->
+  <circle cx="212" cy="88" r="28" fill="#D4873E"/>
+  <circle cx="212" cy="88" r="16" fill="#E8A85A"/>
+  <!-- head -->
+  <circle cx="150" cy="122" r="58" fill="#D4873E"/>
+  <!-- face -->
+  <ellipse cx="150" cy="132" rx="40" ry="34" fill="#E8A85A"/>
+  <!-- eyes -->
+  <circle cx="128" cy="108" r="10" fill="#2C1A0E"/>
+  <circle cx="172" cy="108" r="10" fill="#2C1A0E"/>
+  <circle cx="131" cy="105" r="3"  fill="#fff"/>
+  <circle cx="175" cy="105" r="3"  fill="#fff"/>
+  <!-- nose -->
+  <ellipse cx="150" cy="126" rx="11" ry="8" fill="#8B3A1A"/>
+  <!-- mouth -->
+  <path d="M138 136 Q150 150 162 136" stroke="#8B3A1A" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- left arm -->
+  <ellipse cx="82"  cy="200" rx="22" ry="42" fill="#D4873E" transform="rotate(-20 82 200)"/>
+  <!-- right arm -->
+  <ellipse cx="218" cy="200" rx="22" ry="42" fill="#D4873E" transform="rotate(20 218 200)"/>
+  <!-- left leg -->
+  <ellipse cx="110" cy="265" rx="28" ry="22" fill="#D4873E"/>
+  <!-- right leg -->
+  <ellipse cx="190" cy="265" rx="28" ry="22" fill="#D4873E"/>
+  <!-- tummy patch -->
+  <ellipse cx="150" cy="205" rx="42" ry="48" fill="#E8A85A"/>
+  <!-- bow tie -->
+  <polygon points="126,168 150,178 174,168 150,158" fill="#E53935"/>
+  <circle cx="150" cy="168" r="7" fill="#B71C1C"/>
+  <!-- heart on tummy -->
+  <path d="M142 210 C142 204 150 200 150 204 C150 200 158 204 158 210 C158 216 150 222 150 222 C150 222 142 216 142 210Z" fill="#E53935" opacity="0.6"/>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <rect width="300" height="300" fill="#E8F5E9" rx="20"/>
+  <!-- top-left piece — red -->
+  <path d="M30 30 L130 30 L130 80 Q145 68 160 80 L160 30 L260 30 L260 130 L210 130 Q222 145 210 160 L260 160 L260 260 L160 260 L160 210 Q145 222 130 210 L130 260 L30 260 L30 160 L80 160 Q68 145 80 130 L30 130 Z" fill="none"/>
+  <!-- piece TL -->
+  <path d="M32 32 L128 32 L128 78 Q144 62 162 78 L162 32 L268 32 L268 128 L222 128 Q238 144 222 162 L268 162 L268 268 L162 268 L162 222 Q146 238 128 222 L128 268 L32 268 L32 162 L78 162 Q62 146 78 128 L32 128 Z"
+        fill="#FFFFFF" stroke="#ddd" stroke-width="2"/>
+  <!-- colour the 4 quadrants -->
+  <clipPath id="tl"><rect x="32" y="32" width="96" height="96"/></clipPath>
+  <clipPath id="tr"><rect x="162" y="32" width="106" height="96"/></clipPath>
+  <clipPath id="bl"><rect x="32" y="162" width="96" height="106"/></clipPath>
+  <clipPath id="br"><rect x="162" y="162" width="106" height="106"/></clipPath>
+  <rect x="32"  y="32"  width="96"  height="96"  rx="4" fill="#EF5350" clip-path="url(#tl)"/>
+  <rect x="162" y="32"  width="106" height="96"  rx="4" fill="#FDD835" clip-path="url(#tr)"/>
+  <rect x="32"  y="162" width="96"  height="106" rx="4" fill="#1E88E5" clip-path="url(#bl)"/>
+  <rect x="162" y="162" width="106" height="106" rx="4" fill="#8E24AA" clip-path="url(#br)"/>
+  <!-- dividers -->
+  <line x1="150" y1="32"  x2="150" y2="268" stroke="#fff" stroke-width="4"/>
+  <line x1="32"  y1="150" x2="268" y2="150" stroke="#fff" stroke-width="4"/>
+  <!-- knob connectors (circles) -->
+  <circle cx="150" cy="78"  r="18" fill="#FFF9C4" stroke="#fff" stroke-width="3"/>
+  <circle cx="150" cy="222" r="18" fill="#FFF9C4" stroke="#fff" stroke-width="3"/>
+  <circle cx="78"  cy="150" r="18" fill="#FFF9C4" stroke="#fff" stroke-width="3"/>
+  <circle cx="222" cy="150" r="18" fill="#FFF9C4" stroke="#fff" stroke-width="3"/>
+  <!-- emoji on each piece -->
+  <text x="80"  y="92"  text-anchor="middle" font-size="30">🌟</text>
+  <text x="214" y="92"  text-anchor="middle" font-size="30">🌈</text>
+  <text x="80"  y="222" text-anchor="middle" font-size="30">🦋</text>
+  <text x="214" y="222" text-anchor="middle" font-size="30">🎯</text>
+</svg>

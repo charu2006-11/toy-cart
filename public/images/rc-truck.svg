@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <!-- orange dirt track background -->
+  <rect width="300" height="300" fill="#FFF3E0" rx="20"/>
+  <!-- dirt track -->
+  <ellipse cx="150" cy="270" rx="140" ry="24" fill="#FFCC80" opacity="0.7"/>
+  <!-- truck shadow -->
+  <ellipse cx="150" cy="255" rx="110" ry="14" fill="rgba(0,0,0,0.15)"/>
+  <!-- huge back wheels -->
+  <circle cx="76"  cy="222" r="52" fill="#212121"/>
+  <circle cx="76"  cy="222" r="36" fill="#424242"/>
+  <circle cx="76"  cy="222" r="16" fill="#9E9E9E"/>
+  <circle cx="76"  cy="222" r="6"  fill="#BDBDBD"/>
+  <!-- tread lines back wheel -->
+  <line x1="76" y1="170" x2="76" y2="274" stroke="#616161" stroke-width="4" opacity="0.5"/>
+  <line x1="24" y1="222" x2="128" y2="222" stroke="#616161" stroke-width="4" opacity="0.5"/>
+  <!-- huge front wheels -->
+  <circle cx="228" cy="222" r="52" fill="#212121"/>
+  <circle cx="228" cy="222" r="36" fill="#424242"/>
+  <circle cx="228" cy="222" r="16" fill="#9E9E9E"/>
+  <circle cx="228" cy="222" r="6"  fill="#BDBDBD"/>
+  <line x1="228" y1="170" x2="228" y2="274" stroke="#616161" stroke-width="4" opacity="0.5"/>
+  <line x1="176" y1="222" x2="280" y2="222" stroke="#616161" stroke-width="4" opacity="0.5"/>
+  <!-- chassis bar -->
+  <rect x="58" y="192" width="184" height="16" rx="6" fill="#795548"/>
+  <!-- truck body -->
+  <rect x="42" y="128" width="216" height="80" rx="14" fill="#F4511E"/>
+  <!-- cab top -->
+  <path d="M72 128 L72 88 Q82 66 110 62 L220 62 Q248 66 258 88 L258 128 Z" fill="#E64A19"/>
+  <!-- windscreen -->
+  <rect x="86" y="72" width="100" height="50" rx="8" fill="#B3E5FC" opacity="0.9"/>
+  <!-- side window -->
+  <rect x="192" y="74" width="56" height="42" rx="6" fill="#B3E5FC" opacity="0.75"/>
+  <!-- headlights -->
+  <rect x="248" y="98"  width="24" height="14" rx="5" fill="#FFF59D"/>
+  <circle cx="260" cy="105" r="8" fill="#FFD600" opacity="0.6"/>
+  <!-- tail lights -->
+  <rect x="28" y="134" width="18" height="16" rx="5" fill="#EF5350"/>
+  <rect x="28" y="154" width="18" height="16" rx="5" fill="#EF5350"/>
+  <!-- racing stripes -->
+  <rect x="42" y="148" width="216" height="12" rx="4" fill="#FFD600" opacity="0.85"/>
+  <!-- antenna -->
+  <line x1="242" y1="62" x2="268" y2="20" stroke="#555" stroke-width="3"/>
+  <circle cx="270" cy="18" r="6" fill="#EF5350"/>
+  <!-- mud splatter -->
+  <circle cx="52"  cy="182" r="7"  fill="#8D6E63" opacity="0.5"/>
+  <circle cx="38"  cy="170" r="5"  fill="#8D6E63" opacity="0.4"/>
+  <circle cx="260" cy="178" r="8"  fill="#8D6E63" opacity="0.5"/>
+  <circle cx="272" cy="164" r="5"  fill="#8D6E63" opacity="0.4"/>
+  <!-- RC label -->
+  <rect x="96" y="136" width="60" height="28" rx="6" fill="#fff" opacity="0.3"/>
+  <text x="126" y="156" text-anchor="middle" font-size="16" font-weight="900" font-family="Arial" fill="#fff">4WD</text>
+</svg>
